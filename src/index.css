@@ -1,13 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
+  font-size: 14px;
+  background-color: #1a240f;
+  color: #ffffff;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+  /* font-optical-sizing: auto; */
+  font-style: normal;
+  /* font-variation-settings:"slnt" 0; */
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+/* for the scroll bar */
+html {
+  /* --scrollbarBG: #1c2127; */
+  --scrollbarBG: #c1e4d8;
+  --thumbBG: #98a62f;
+}
+body::-webkit-scrollbar {
+  width: 5px;
+}
+body {
+  scrollbar-width: thin;
+  scrollbar-color: var(--thumbBG) var(--scrollbarBG);
+}
+body::-webkit-scrollbar-track {
+  background: var(--scrollbarBG);
+}
+body::-webkit-scrollbar-thumb {
+  background-color: var(--thumbBG);
+  border-radius: 6px;
+  border: 0.5rem solid var(--scrollbarBG);
+}
+p,
+h1,
+h2,
+h3,
+h4,
+h5 {
+  margin: 0px;
+  padding: 0px;
+}
+input{
+  outline: unset;
+}
+input:focus {
+  border: unset;
+  /* border: unset; */
+  box-shadow: none;
+}
+
+@layer components {
+  .container {
+    @apply md:max-w-[1223px] w-full mx-auto px-2 pl-[17px] lg:pl-0 pr-[17px] lg:pr-0;
+  }
+  /* .border-up {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .border {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .link-transition {
+    transition: all 1s ease;
+  }
+  .link-transition:hover {
+    transform: scale(1.01);
+  }
+  .link-transition:active {
+    transform: translateY(0px) scale(1);
+  } */
+
+  /* .containerWrapCooperative {
+    @apply md:max-w-[1223px] w-full mx-auto px-2 pl-[17px] lg:pl-2 pr-[17px] lg:pr-2;
+  } */
+  /* .borderStroke {
+    @apply border border-stroke;
+  }
+
+  .pageWrap {
+    @apply md:p-6 p-3 sm:m-6 m-3 rounded bg-white;
+  }
+  .input {
+    @apply w-full px-[12px] py-[10px] text-[12px] border border-stroke bg-[#FAFBFD] rounded focus:outline-none focus:ring-1 focus:ring-primary-800 focus:border-primary-800 ring-primary-800;
+  }
+  .flexCenter {
+    @apply flex items-center;
+  }
+  label {
+    @apply text-sm;
+  }
+  h1 {
+    @apply lg:text-5xl sm:text-3xl text-2xl font-medium;
+  }
+  h2 {
+    @apply lg:text-[34px] sm:text-3xl text-2xl font-medium;
+  }
+  h3 {
+    @apply lg:text-[30px] sm:text-2xl text-xl font-medium leading-10;
+  }
+  h4 {
+    @apply lg:text-[24px] sm:text-[20px] text-[18px] leading-10;
+  }
+  h5 {
+    @apply lg:text-[20px] sm:text-[17px] text-[15px] leading-10;
+  }
+  p {
+    @apply md:text-base text-sm;
+  }
+  span {
+    @apply sm:text-sm text-xs;
+  } */
 }
