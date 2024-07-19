@@ -17,7 +17,7 @@ const Footer = () => {
     { id: 2, header: 'Events', to: '/events' },
     { id: 3, header: 'Reports', to: '/reports' },
     { id: 4, header: 'Contact Us', to: '/contact-us' },
-    { id: 5, header: 'FAQs', to: '/faqs' },
+    { id: 5, header: 'FAQs', to: '/frequently-asked-questions' },
   ];
   const mySocialsData = [
     { id: 1, header: 'Twitter', to: '/twitter' },

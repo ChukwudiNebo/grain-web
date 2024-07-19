@@ -1,9 +1,13 @@
 const routeNames = {
   home: '/',
   about: '/about-us',
-  expertise:'/expertise',
+  expertise: '/expertise',
   insights: '/insights',
   privacyPolicy: '/privacy-policy',
+  contactUs: '/contact-us',
+  faqs: 'frequently-asked-questions',
+  researchAndReport: '/research',
+  pmagWorkshop: '/pmag-workshop-empowerment',
   termsAndConditions: '/terms-and-conditions',
   noWhere: '*',
 };

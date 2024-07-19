@@ -23,7 +23,9 @@ import expert8 from '../assets/about-us/expert4.svg';
 import expert9 from '../assets/about-us/expert4.svg';
 import expert10 from '../assets/about-us/expert6.svg';
 import expertise from '../assets/expertise.svg';
-
+import workshopFaqs from '../assets/faqs/workshopFaqs.svg';
+import registationFaqs from '../assets/faqs/registationFaqs.svg';
+import paymentFaqs from '../assets/faqs/paymentFaqs.svg';
 
 export const useIcons = () => {
   return {
@@ -52,5 +54,8 @@ export const useIcons = () => {
     expert9,
     expert10,
     expertise,
+    workshopFaqs,
+    registationFaqs,
+    paymentFaqs,
   };
 };

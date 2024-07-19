@@ -8,6 +8,10 @@ import Homepage from '../views/pages/home/Homepage';
 import AboutUs from '../views/pages/about-us/AboutUs';
 import TermsAndConditions from '../views/pages/terms-and-conditions/TermsAndConditions';
 import Expertise from '../views/pages/expertise/Expertise';
+import ContactUs from '../views/pages/contact-us/ContactUs';
+import FAQS from '../views/pages/faqs/FAQS';
+import ResearchAndReports from '../views/pages/research-and-reports/ResearchAndReports';
+import PmagWorkshop from '../views/pages/pmag-workshop/PmagWorkshop';
 
 // Import lazy-loaded components
 // const Homepage = lazy(async () => await import('../views/pages/home/Homepage'));
@@ -31,6 +35,22 @@ const Router = (): JSX.Element => {
     {
       path: routeNames.insights,
       element: <Insight />,
+    },
+    {
+      path: routeNames.contactUs,
+      element: <ContactUs />,
+    },
+    {
+      path: routeNames.faqs,
+      element: <FAQS />,
+    },
+    {
+      path: routeNames.researchAndReport,
+      element: <ResearchAndReports />,
+    },
+    {
+      path: routeNames.pmagWorkshop,
+      element: <PmagWorkshop />,
     },
     {
       path: routeNames.privacyPolicy,
