@@ -1,11 +1,18 @@
-import React from 'react'
+import React from 'react';
+import LayoutWrapper from '../../wrappers/layout/LayoutWrapper';
+import HeroBG from '../../components/molecules/hero-bg/HeroBG';
 
 const PmagWorkshop = () => {
   return (
-    <div>
-      
-    </div>
-  )
-}
+    <>
+      <LayoutWrapper>
+        <HeroBG
+          title='Performance Management Academy Global '
+          header='PMAG Workshop Empowerment'
+        />
+      </LayoutWrapper>
+    </>
+  );
+};
 
-export default PmagWorkshop
+export default PmagWorkshop;

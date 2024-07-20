@@ -28,6 +28,8 @@ module.exports = {
         },
         tertiary: {
           100: '#7C7C7C',
+          200: '#3D3D3D',
+          300: '#EFEFEF',
         },
       },
       backgroundImage: {

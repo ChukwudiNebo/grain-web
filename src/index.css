@@ -12,6 +12,7 @@ body {
   font-family: 'Inter', sans-serif;
   /* font-optical-sizing: auto; */
   font-style: normal;
+  scroll-behavior: smooth;
   /* font-variation-settings:"slnt" 0; */
 }
 
@@ -19,7 +20,7 @@ body {
 html {
   /* --scrollbarBG: #1c2127; */
   --scrollbarBG: #c1e4d8;
-  --thumbBG: #98a62f;
+  --thumbBG: #0f0f0e;
 }
 body::-webkit-scrollbar {
   width: 5px;

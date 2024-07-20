@@ -26,6 +26,8 @@ import expertise from '../assets/expertise.svg';
 import workshopFaqs from '../assets/faqs/workshopFaqs.svg';
 import registationFaqs from '../assets/faqs/registationFaqs.svg';
 import paymentFaqs from '../assets/faqs/paymentFaqs.svg';
+import redCheckIcon from '../assets/redCheckIcon.svg';
+import researchIcon from '../assets/researchIcon.svg';
 
 export const useIcons = () => {
   return {
@@ -57,5 +59,7 @@ export const useIcons = () => {
     workshopFaqs,
     registationFaqs,
     paymentFaqs,
+    redCheckIcon,
+    researchIcon,
   };
 };
