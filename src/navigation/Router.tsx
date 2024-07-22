@@ -12,6 +12,7 @@ import ContactUs from '../views/pages/contact-us/ContactUs';
 import FAQS from '../views/pages/faqs/FAQS';
 import ResearchAndReports from '../views/pages/research-and-reports/ResearchAndReports';
 import PmagWorkshop from '../views/pages/pmag-workshop/PmagWorkshop';
+import NewsDetails from '../views/pages/news-details/NewsDetails';
 
 // Import lazy-loaded components
 // const Homepage = lazy(async () => await import('../views/pages/home/Homepage'));
@@ -35,6 +36,10 @@ const Router = (): JSX.Element => {
     {
       path: routeNames.insights,
       element: <Insight />,
+    },
+    {
+      path: routeNames.newsDetails,
+      element: <NewsDetails />,
     },
     {
       path: routeNames.contactUs,

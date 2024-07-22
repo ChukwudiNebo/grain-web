@@ -3,6 +3,7 @@ import LayoutWrapper from '../../wrappers/layout/LayoutWrapper';
 import { useIcons } from '../../../hooks/useIcons';
 import HeroBG from '../../components/molecules/hero-bg/HeroBG';
 import Button from '../../components/atoms/button/Button';
+import { Link } from 'react-router-dom';
 
 const Insight = () => {
   const { trendingInsights, trendingInsights2, trendingInsights3 } = useIcons();
@@ -110,7 +111,7 @@ const Insight = () => {
           </div>
           <div className='container grid grid-cols-1 md:grid-cols-3 md:gap-[32px] mt-[86px] gap-y-[45px] mb-[45px]'>
             {trendingInsightsData.map((data, index) => (
-              <div key={index}>
+              <Link to={`/news-insights/${data.id}`} key={index}>
                 <img
                   src={data.img}
                   alt='grain consulting'
@@ -126,7 +127,7 @@ const Insight = () => {
                   {data.paragraph}
                 </p>
                 <p className='text-secondary-100 text-sm'>{data.date}</p>
-              </div>
+              </Link>
             ))}
           </div>
           <Button

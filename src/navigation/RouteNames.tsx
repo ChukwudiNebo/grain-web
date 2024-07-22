@@ -3,6 +3,7 @@ const routeNames = {
   about: '/about-us',
   expertise: '/expertise',
   insights: '/insights',
+  newsDetails: '/news-insights/:id',
   privacyPolicy: '/privacy-policy',
   contactUs: '/contact-us',
   faqs: 'frequently-asked-questions',
