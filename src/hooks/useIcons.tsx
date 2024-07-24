@@ -29,6 +29,9 @@ import paymentFaqs from '../assets/faqs/paymentFaqs.svg';
 import redCheckIcon from '../assets/redCheckIcon.svg';
 import researchIcon from '../assets/researchIcon.svg';
 import guyOnLaptop from '../assets/guyOnLaptop.svg';
+import twitter from '../assets/social-media/twitter.svg';
+import linkedIn from '../assets/social-media/linkedin.svg';
+import facebook from '../assets/social-media/facebook.svg';
 
 export const useIcons = () => {
   return {
@@ -63,5 +66,8 @@ export const useIcons = () => {
     redCheckIcon,
     researchIcon,
     guyOnLaptop,
+    twitter,
+    linkedIn,
+    facebook,
   };
 };

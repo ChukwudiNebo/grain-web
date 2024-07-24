@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import Input from '../../atoms/input/Input';
 import { Link } from 'react-router-dom';
+import Button from '../../atoms/button/Button';
+import SocialMediaIcons from '../../molecules/social-media-icons/SocialMediaIcons';
 
 const ContactUsForm = () => {
   const [formField, setFormfield] = useState<{
@@ -89,6 +91,15 @@ const ContactUsForm = () => {
                 className='contactUs-input py-[10px] px-[14px] w-full'
               />
             </span>
+            <div className='mt-[20px]'>
+              <p className='text-secondary-200 text-base mb-[32px]'>
+                We look forward to seeing you at our workshops
+              </p>
+              <Button
+                heading='Send message'
+                className='w-full text-white bg-[#608030]'
+              />
+            </div>
           </div>
         </div>
         <div className='w-[576px]'>
@@ -108,11 +119,13 @@ const ContactUsForm = () => {
               See All Questions
             </Link>
           </div>
-          <div className='mt-[123px]'>
-            <p className='text-primary-600 text-xl font-medium w-[80%] px-[17px]'>
+          <div className='mt-[163px] px-[17px]'>
+            <p className='text-primary-600 text-xl font-medium w-[80%] '>
               Follow us on social media for the latest updates and insights
             </p>
-            <div></div>
+            <div className='mt-[24px]'>
+              <SocialMediaIcons />
+            </div>
           </div>
         </div>
       </div>
