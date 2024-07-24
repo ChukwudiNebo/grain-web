@@ -10,7 +10,12 @@ const Events = () => {
           header='Upcoming Events'
           paragraph='Explore upcoming workshops, policy debates, and other relevant events hosted by Grain Consulting. Stay informed about industry trends, regulatory changes, and networking opportunities to enhance your professional development and strategic decision-making.'
         >
-          <div>Conference | Policy debates | Webinar | Workshops</div>
+          <div className='pt-[24px]'>
+            <span className='pr-3'>Conference</span>|{' '}
+            <span className='px-3'>Policy debates</span>|{' '}
+            <span className='px-3'>Webinar</span>|
+            <span className='pl-3'>Workshops</span>
+          </div>
         </HeroBG>
         <div></div>
       </LayoutWrapper>

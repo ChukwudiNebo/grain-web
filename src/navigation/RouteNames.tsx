@@ -7,7 +7,7 @@ const routeNames = {
   privacyPolicy: '/privacy-policy',
   contactUs: '/contact-us',
   faqs: '/frequently-asked-questions',
-  eevnts:'/events',
+  events:'/events',
   researchAndReport: '/research',
   pmagWorkshop: '/pmag-workshop-empowerment',
   termsAndConditions: '/terms-and-conditions',
