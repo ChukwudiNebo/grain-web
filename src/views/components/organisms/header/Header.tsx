@@ -24,7 +24,7 @@ const Header = () => {
       to: '/pmag-workshop-empowerment',
     },
     { title: 'Resource', to: '/resource' },
-    { title: 'Contact', to: '/contact' },
+    { title: 'Contact', to: '/contact-us' },
   ];
   return (
     <>

@@ -8,6 +8,7 @@ interface InputProp {
   onChange?: (e: ChangeEvent<HTMLInputElement>) => void;
   value?: string | number | readonly string[];
   name?: string;
+  img?: string;
 }
 
 const Input = ({
@@ -17,6 +18,7 @@ const Input = ({
   onChange,
   value,
   name,
+  img,
 }: InputProp) => {
   const { yellowArrow } = useIcons();
   const classNames = [className].join(' ').trim();
@@ -34,7 +36,7 @@ const Input = ({
         disabled={disabled}
       />
       <span className='relative left-[-41px]'>
-        <img src={yellowArrow} alt='grain consultant' />
+        {img && <img src={yellowArrow} alt='grain consultant' />}
       </span>
     </div>
   );

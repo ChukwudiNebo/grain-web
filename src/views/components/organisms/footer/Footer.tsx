@@ -118,6 +118,7 @@ const Footer = () => {
                   placeholderText='Enter your email'
                   name='search'
                   className='rounded-[50px] h-[44px] pl-[27px] text-[#464646] text-sm w-[288px] placeholder:text-[#464646] border border-[#D0D5DD]'
+                  img='img'
                 />
               </div>
             </div>

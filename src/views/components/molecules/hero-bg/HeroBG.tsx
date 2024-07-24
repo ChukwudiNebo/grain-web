@@ -4,9 +4,10 @@ interface HeroBgProp {
   title?: string;
   header: string;
   paragraph?: string;
+  children?: React.ReactNode;
 }
 
-const HeroBG = ({ title, header,paragraph }: HeroBgProp) => {
+const HeroBG = ({ title, header, paragraph,children }: HeroBgProp) => {
   return (
     <div className='bg-heroBG bg-right bg-no-repeat bg-cover text-center py-[138px]'>
       {title && (
@@ -22,6 +23,7 @@ const HeroBG = ({ title, header,paragraph }: HeroBgProp) => {
           {paragraph}
         </p>
       )}
+      <p>{children}</p>
     </div>
   );
 };

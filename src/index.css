@@ -46,7 +46,7 @@ h5 {
   margin: 0px;
   padding: 0px;
 }
-input{
+input {
   outline: unset;
 }
 input:focus {
@@ -58,6 +58,21 @@ input:focus {
 @layer components {
   .container {
     @apply md:max-w-[1223px] w-full mx-auto px-2 pl-[17px] lg:pl-0 pr-[17px] lg:pr-0;
+  }
+  .contactUs-input {
+    color: #3D3D3D;
+    border: 1px solid #d0d5dd !important;
+    border-radius: 8px;
+    -webkit-border-radius: 8px;
+    -moz-border-radius: 8px;
+    -ms-border-radius: 8px;
+    -o-border-radius: 8px;
+}
+  .contactUs-input::placeholder {
+    font-size: 14px;
+    font-weight: lighter;
+    line-height: 24px;
+    color: #3D3D3D;
   }
   /* .border-up {
     border-top: 1px solid rgba(255, 255, 255, 0.1);
