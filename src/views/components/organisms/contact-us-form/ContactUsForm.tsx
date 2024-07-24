@@ -24,7 +24,7 @@ const ContactUsForm = () => {
   };
   return (
     <div className='bg-white pt-[112px] pb-[144px]'>
-      <div className='container flex'>
+      <div className='container flex gap-[64px]'>
         <div>
           <div className='border border-[#E9E9E9] py-[40px] px-[48px] rounded-lg md:w-[576px] w-full flex flex-col gap-y-[24px]'>
             <div className='flex flex-col md:flex-row items-start justify-between'>
@@ -91,17 +91,27 @@ const ContactUsForm = () => {
             </span>
           </div>
         </div>
-        <div>
-          <div>
-            <h6>Frequently Asked Questions</h6>
-            <p>
+        <div className='w-[576px]'>
+          {/* flex flex-col justify-between */}
+          <div className='border border-[#EFEFEF] px-[17px] py-[36px] rounded-lg'>
+            <h6 className='text-xl font-medium text-primary-600'>
+              Frequently Asked Questions
+            </h6>
+            <p className='text-base text-secondary-400 font-normal mt-[8px] mb-[20px]'>
               Find answers to commonly asked questions about our product or
               service in our comprehensive FAQ section.
             </p>
-            <Link to='questions'>See All Questions</Link>
+            <Link
+              to='questions'
+              className='underline text-[#779A3E] underline-offset-[3px]'
+            >
+              See All Questions
+            </Link>
           </div>
-          <div>
-            <p>Follow us on social media for the latest updates and insights</p>
+          <div className='mt-[123px]'>
+            <p className='text-primary-600 text-xl font-medium w-[80%] px-[17px]'>
+              Follow us on social media for the latest updates and insights
+            </p>
             <div></div>
           </div>
         </div>
