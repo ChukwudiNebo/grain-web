@@ -9,6 +9,7 @@ const routeNames = {
   faqs: '/frequently-asked-questions',
   events:'/events',
   researchAndReport: '/research',
+  researchAndReportDetails:'/research',
   pmagWorkshop: '/pmag-workshop-empowerment',
   termsAndConditions: '/terms-and-conditions',
   noWhere: '*',

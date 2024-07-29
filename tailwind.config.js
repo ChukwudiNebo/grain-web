@@ -32,6 +32,7 @@ module.exports = {
           300: '#EFEFEF',
           400: '#555555',
           500: '#1A240F',
+          600: '#454545',
         },
       },
       backgroundImage: {

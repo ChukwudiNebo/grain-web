@@ -23,7 +23,7 @@ const HeroBG = ({ title, header, paragraph,children }: HeroBgProp) => {
           {paragraph}
         </p>
       )}
-      <p>{children}</p>
+      <div>{children}</div>
     </div>
   );
 };

@@ -32,6 +32,7 @@ import guyOnLaptop from '../assets/guyOnLaptop.svg';
 import twitter from '../assets/social-media/twitter.svg';
 import linkedIn from '../assets/social-media/linkedin.svg';
 import facebook from '../assets/social-media/facebook.svg';
+import upcomingEvents from '../assets/upcomingEvents.svg'
 
 export const useIcons = () => {
   return {
@@ -69,5 +70,6 @@ export const useIcons = () => {
     twitter,
     linkedIn,
     facebook,
+    upcomingEvents,
   };
 };
