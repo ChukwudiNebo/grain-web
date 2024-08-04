@@ -26,10 +26,10 @@ const Footer = () => {
     { id: 4, header: 'LinkedIn', to: '/linkedin' },
   ];
   return (
-    <section className='bg-[#1A240F] md:pt-[46px] relative'>
+    <section className='bg-[#1A240F] pt-[90px] lg:pt-[46px] relative'>
       <div className='container'>
-        <div className='md:flex md:items-center md:justify-between'>
-          <div className='text-primary-900 md:text-[49px] font-black max-w-[40%] md:leading-[54px]'>
+        <div className='flex flex-col md:flex-row md:items-center max-md:gap-y-[35px] md:justify-between'>
+          <div className='text-primary-900 text-[35px] md:text-[49px] font-black lg:max-w-[40%] leading-[49px] md:leading-[54px]'>
             Intrested in PMAG Workshop?
           </div>
           <Button
@@ -39,21 +39,21 @@ const Footer = () => {
           />
         </div>
 
-        <div className='relative md:mt-[46.5px] md:mb-[33px] md:flex md:justify-between'>
+        <div className='relative mt-[67px] lg:mt-[86.5px] my-[33px] flex flex-col lg:flex-row md:justify-between'>
           <div>
             <span className='block'>
               <img
                 src={logo}
                 alt='logo'
-                className='w-[140px] md:w-[229px] md:h-[44px] h-[29px]'
+                className='w-[200px] md:w-[229px] md:h-[44px] h-[56px]'
               />
             </span>
-            <p className='text-sm text-primary-200 md:mt-[32px] max-w-[240px]'>
+            <p className='text-base lg:text-sm text-primary-200 mt-[25px] lg:mt-[32px] md:w-[80%] lg:w-[240px] max-lg:mb-[77px] font-medium'>
               At grain consulting we are focused on helping companies and
               leaders inspire positive change. 
             </p>
           </div>
-          <div className=' flex flex-col md:flex-row md:gap-[95px]'>
+          <div className=' flex flex-col md:flex-row md:flex-wrap gap-y-[45px] xl:gap-[95px] lg:gap-[55px] md:justify-between'>
             <div>
               <h3 className='text-base font-medium text-primary-300'>
                 Company
@@ -127,15 +127,15 @@ const Footer = () => {
         <img
           src={rippleFooter}
           alt='grain consultant'
-          className='absolute right-0 top-[170px] h-[256px] hidden md:block'
+          className='absolute right-0 top-[200px] h-[256px] hidden xl:block'
         />
       </div>
-      <div className='bg-[#364423] md:py-[15px] md:mb-[20px]'>
-        <div className='container flex flex-wrap justify-center items-center md:justify-between max-md:text-center max-md:mb-[59px] max-md:gap-[20px] font-medium text-white'>
-          <div className='max-md:order-2 font-normal text-xs'>
+      <div className='bg-[#364423] py-[43px] md:py-[15px] max-md:mb-[20px] md:mb-[20px]'>
+        <div className='container flex flex-wrap justify-start md:items-center md:justify-between md:text-center text-left max-md:gap-[24px] font-medium text-white'>
+          <div className='font-normal text-sm md:text-xs'>
             ©{new Date().getFullYear()} GRAIN. All rights reserved.
           </div>
-          <div className='flex gap-[16px] items-center max-md:order-1 max-md:justify-center text-xs font-normal'>
+          <div className='flex gap-[16px] items-center max-md:justify-center md:text-xs font-normal text-sm'>
             <Link to={'/terms-and-conditions'}>
               <div>Terms and conditions</div>
             </Link>

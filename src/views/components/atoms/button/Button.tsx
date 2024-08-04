@@ -19,7 +19,7 @@ const Button = ({
   const { buttonArrow, whiteArrow } = useIcons();
   return (
     <button
-      className={`${className} rounded-[50px] text-base flex items-center justify-center gap-[10px] border h-[52px]`}
+      className={`${className} rounded-[50px] text-base flex items-center justify-center gap-[10px] border h-[52px] font-medium`}
       onClick={onClick}
     >
       <p>{heading}</p>

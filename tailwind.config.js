@@ -39,6 +39,7 @@ module.exports = {
         projectManagerBg: "url('../src/assets/home/projectMangerBG.svg')",
         homeBG: "url('../src/assets/home/homeBG.svg')",
         heroBG: "url('../src/assets/heroBg.svg')",
+        heroGif: "url('../src/assets/gif/grain compressed.gif')",
         // heroBG: "url('../src/assets/homeBG.svg')",
       },
     },

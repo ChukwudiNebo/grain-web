@@ -1,8 +1,9 @@
 import React from 'react';
 import { useIcons } from '../../../../hooks/useIcons';
+import { Link } from 'react-router-dom';
 
 const ResearchActivities = () => {
-    const { redCheckIcon, researchIcon } = useIcons();
+  const { redCheckIcon, researchIcon } = useIcons();
   const researchActivityData = [
     {
       id: 1,
@@ -69,7 +70,7 @@ const ResearchActivities = () => {
       <div className='container'>
         <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[96px] pb-[197px]'>
           {researchActivityData.map((data, index) => (
-            <div key={index} className='w-[100%]'>
+            <Link to={`/research/${data.id}`} key={index} className='w-[100%]'>
               <img
                 src={researchIcon}
                 alt='grain consult'
@@ -101,7 +102,7 @@ const ResearchActivities = () => {
                   ))}
                 </p>
               )}
-            </div>
+            </Link>
           ))}
         </div>
       </div>

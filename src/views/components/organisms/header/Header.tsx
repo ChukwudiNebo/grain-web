@@ -23,7 +23,7 @@ const Header = () => {
       title: 'PMAG Workshop',
       to: '/pmag-workshop-empowerment',
     },
-    { title: 'Resource', to: '/resource' },
+    { title: 'Research', to: '/research' },
     { title: 'Contact', to: '/contact-us' },
   ];
   return (
@@ -36,7 +36,11 @@ const Header = () => {
               <img src={logo} alt='logo' className='w-full h-[44px]' />
             </span>
             <span className='md:hidden'>
-              <img src={mobileLogo} alt='logo' className='w-full h-[27px]' />
+              <img
+                src={mobileLogo}
+                alt='logo'
+                className='w-[190px] md:w-[229px] md:h-[44px] h-[56px]'
+              />
             </span>
           </Link>
           <div className='flex items-center'>
@@ -71,13 +75,13 @@ const Header = () => {
           <button
             type='button'
             onClick={handleClick}
-            className={`md:hidden flex text-primary-800 `}
+            className={`md:hidden flex text-white `}
           >
-            <MenuIcon size={50} strokeWidth={3} width={30} />
+            <MenuIcon size={50} strokeWidth={2.3} width={30} />
           </button>
           {open && (
             <div className='bg-slate/5 z-40 fixed top-0 left-0 w-full h-screen'>
-              <nav className='relative flex flex-col items-center lg:gap-[77px] md:gap-10 gap-6 w-full bg-primary-800 py-16 h-screen justify-center'>
+              <nav className='relative flex flex-col items-center lg:gap-[77px] md:gap-10 gap-6 w-full bg-primary-700 pb-16 h-screen justify-center'>
                 <button
                   type='button'
                   onClick={handleClick}
@@ -90,7 +94,7 @@ const Header = () => {
                     viewBox='0 0 24 24'
                     strokeWidth={1.5}
                     stroke='currentColor'
-                    className='w-10 h-10 text-white border rounded-full p-1 '
+                    className='w-8 h-8 text-white border rounded-full p-1 '
                   >
                     <path
                       strokeLinecap='round'

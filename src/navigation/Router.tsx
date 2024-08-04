@@ -14,7 +14,7 @@ import ResearchAndReports from '../views/pages/research-and-reports/ResearchAndR
 import PmagWorkshop from '../views/pages/pmag-workshop/PmagWorkshop';
 import NewsDetails from '../views/pages/news-details/NewsDetails';
 import Events from '../views/pages/events/Events';
-
+import ReportsAndResearchDetailsPage from '../views/pages/reports-and-research/ReportsAndResearchDetailsPage';
 
 // Import lazy-loaded components
 // const Homepage = lazy(async () => await import('../views/pages/home/Homepage'));
@@ -54,6 +54,10 @@ const Router = (): JSX.Element => {
     {
       path: routeNames.researchAndReport,
       element: <ResearchAndReports />,
+    },
+    {
+      path: routeNames.researchAndReportDetails,
+      element: <ReportsAndResearchDetailsPage />,
     },
     {
       path: routeNames.pmagWorkshop,
