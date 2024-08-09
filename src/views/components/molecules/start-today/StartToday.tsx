@@ -39,8 +39,8 @@ const StartToday = () => {
     },
   ];
   return (
-    <section className='pb-[187px] md:pt-[178px]'>
-      <h1 className='md:mb-[79px] md:text-[50px] md:leading-[70px] text-center font-extrabold text-white w-[70%] mx-auto'>
+    <section className='pb-[82px] md:pb-[187px] pt-[126px] md:pt-[178px]'>
+      <h1 className='mb-[79px] text-[25px] leading-[35px] md:text-[50px] md:leading-[70px] text-center font-extrabold text-white w-[95%] md:w-[70%] mx-auto'>
         Start Today and Register for PMAG{' '}
         <span className='text-[#bc9e13]'>Workshops</span>
       </h1>
@@ -48,8 +48,8 @@ const StartToday = () => {
         {startTodayData.map((data, index) => (
           <div key={index}>
             <h6 className='text-center bg-secondary-300 rounded-full w-[48px] mx-auto p-2 text-2xl font-medium'>{data.id}</h6>
-            <h3 className='text-center text-2xl my-[12px] text-white'>{data.title}</h3>
-            <p className='text-center text-primary-300 w-[75%] mx-auto'>{data.paragraph}</p>
+            <h3 className='text-center text-xl md:text-2xl my-[12px] text-white'>{data.title}</h3>
+            <p className='text-center text-primary-300 w-[90%] md:w-[75%] mx-auto text-base'>{data.paragraph}</p>
           </div>
         ))}
       </div>

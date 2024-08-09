@@ -40,7 +40,7 @@ const UnlockYourPotential = () => {
   ];
   return (
     <div className='container'>
-      <h1 className='md:text-[50px] md:leading-[70px] text-center font-extrabold text-white w-[60%] mx-auto'>
+      <h1 className='text-[25px] md:text-[50px] md:leading-[70px] text-center font-extrabold text-white md:w-[60%] mx-auto'>
         Unlock Your Potential with PMAG{' '}
         <span className='text-[#bc9e13]'>Workshops</span>
       </h1>

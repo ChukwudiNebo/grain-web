@@ -5,12 +5,12 @@ import { useIcons } from '../../../../hooks/useIcons';
 const BrightIdeas = () => {
   const { brightIdea } = useIcons();
   return (
-    <div className='bg-white flex flex-col md:flex-row items-center'>
-      <div className='container md:pl-[110px]'>
-        <h2 className='text-primary-600  md:text-[50px] md:leading-[60px] max-w-[500px] font-extrabold'>
+    <div className='bg-white flex flex-col md:flex-row items-center max-md:pb-[59px]'>
+      <div className='container md:pl-[110px] max-md:order-1'>
+        <h2 className='text-primary-600 text-3xl  xl:text-[50px] md:leading-[60px] max-w-[500px] font-extrabold max-md:mt-[93px]'>
           Fresh insights & bright ideas
         </h2>
-        <p className='text-secondary-400 py-[35px] text-lg max-w-[85%]'>
+        <p className='text-secondary-400 py-[35px] text-base md:text-lg md:max-w-[85%]'>
           Stay ahead of the curve with our latest PR insights, industry trends,
           and relevant topics.
         </p>
@@ -23,7 +23,7 @@ const BrightIdeas = () => {
       <img
         src={brightIdea}
         alt='grain consultant'
-        className='w-[798px] h-[549px] object-contain'
+        className='w-[360px] xl:w-[798px] xl:h-[549px] object-contain'
       />
     </div>
   );

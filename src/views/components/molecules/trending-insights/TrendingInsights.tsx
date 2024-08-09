@@ -33,26 +33,26 @@ const TrendingInsights = () => {
     },
   ];
   return (
-    <section className='bg-white md:py-[159px]'>
+    <section className='bg-white py-[65px] md:py-[159px]'>
       <div>
-        <h1 className='md:mb-[88px] text-primary-600 md:text-[64px] leading-[60px] text-center font-extrabold'>
+        <h1 className='mb-[29px] md:mb-[88px] text-primary-600 text-[25px] md:text-[64px] leading-[60px] text-center font-extrabold'>
           Trending insights
         </h1>
-        <div className='container md:flex md:gap-[32px]'>
+        <div className='container flex gap-[13px] md:gap-[32px] max-md:overflow-x-scroll max-md:no-scrollbar'>
           {trendingInsightsData.map((data, index) => (
-            <div key={index}>
+            <div key={index} className=''>
               <img
                 src={data.img}
                 alt='grain consulting'
-                className='md:w-[384px] md:h-[240px]'
+                className='w-[340px] md:w-[384px] md:h-[240px]'
               />
-              <h6 className='text-primary-800 md:text-lg font-light mt-[20px]'>
+              <h6 className='text-primary-800 text-sm md:text-lg font-light mt-[20px] max-md:w-[300px]'>
                 {data.title}
               </h6>
-              <h3 className='text-primary-700 md:py-[10px] text-2xl w-[90%] font-medium'>
+              <h3 className='text-primary-700 py-[10px] text-xl max-md:leading-[32px] md:text-2xl md:w-[90%] font-medium '>
                 {data.heading}
               </h3>
-              <p className='text-secondary-200 w-[98%] mb-[24px] text-base'>
+              <p className='text-secondary-200 w-[99%] md:w-[98%] mb-[24px] text-sm max-md:leading-[24px] md:text-base'>
                 {data.paragraph}
               </p>
               <p className='text-secondary-100 text-sm'>{data.date}</p>

@@ -14,8 +14,8 @@ const Homepage = () => {
       <LayoutWrapper>
         <HomepageHero />
         <CommunicationPotential />
-        {/* <UnlockYourPotential /> */}
-        {/* <BrightIdeas /> */}
+        <UnlockYourPotential />
+        <BrightIdeas />
         <StartToday />
         <TrendingInsights />
         <ProjectManagerSection />
