@@ -37,13 +37,17 @@ const CommunicationPotential = () => {
     },
   ];
   return (
-    <section className='pb-[200px] md:pt-[178px]'>
-      <h1 className='md:mb-[86px] md:text-[50px] md:leading-[70px] text-center font-extrabold text-white w-[50%] mx-auto'>
-        Unlocking Your Communication <span className='text-[#bc9e13]'>Potential</span>
+    <section className='pb-[86px] md:pb-[200px] pt-[70px] md:pt-[178px]'>
+      <h1 className='mb-[86px] md:mb-[86px] text-[25px] leading-[35px] md:text-[50px] md:leading-[70px] text-center font-extrabold text-white lg:w-[50%] mx-auto'>
+        Unlocking Your Communication{' '}
+        <span className='text-[#bc9e13]'>Potential</span>
       </h1>
       <div className='container grid grid-cols-1 md:grid-cols-3 gap-y-[64px] gap-x-[32px]'>
         {communicationPotentialData.map((data, index) => (
-          <div key={index} className='bg-secondary-700 max-w-fit px-[20px] py-[47px] rounded-[15px]'>
+          <div
+            key={index}
+            className='bg-secondary-700 max-w-fit px-[20px] py-[47px] rounded-[15px]'
+          >
             <h6 className='text-center bg-secondary-300 rounded-full w-[48px] mx-auto p-2 text-2xl font-medium'>
               {data.id}
             </h6>
