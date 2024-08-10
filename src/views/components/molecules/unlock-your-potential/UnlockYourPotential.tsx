@@ -44,37 +44,49 @@ const UnlockYourPotential = () => {
         Unlock Your Potential with PMAG{' '}
         <span className='text-[#bc9e13]'>Workshops</span>
       </h1>
-      <div className='container my-[98px] flex flex-col gap-[98px]'>
+      <div className='my-[56px] lg:my-[98px] flex flex-col  gap-[72px] lg:gap-[98px]'>
         {unlockYourPotentialData.map((data, index) => (
           <div
             key={index}
-            className='flex flex-col md:flex-row items-center gap-[96px]'
+            className='flex flex-col lg:flex-row items-center lg:gap-[96px]'
           >
             <img
               src={data.img}
               alt='grain consultant'
-              className={`object-contain w-[481px] h-[476px] ${
-                data.id === 2 ? 'order-2' : 'order-1'
+              className={`object-contain w-full h-[276px] lg:w-[481px] lg:h-[476px] ${
+                data.id === 2 ? 'lg:order-2' : 'lg:order-1'
               }`}
             />
-            <div className={`${data.id === 2 ? 'order-1' : 'order-2'}`}>
-              <h3 className='text-[40px] leading-[38px] font-extrabold'>
+            <div className={`${data.id === 2 ? 'lg:order-1' : 'lg:order-2'}`}>
+              <h3 className='text-[25px] lg:text-[40px] leading-[38px] font-medium md:font-extrabold max-md:mt-[10px]'>
                 {data.title}
               </h3>
-              <p className='py-[30px] text-secondary-500 text-lg font-normal w-[40vw]'>
+              <p className='pt-[30px] pb-[32px]  lg:py-[30px] text-secondary-500 text-base lg:text-lg font-light lg:font-normal lg:w-[40vw]'>
                 {data.paragraph}
               </p>
               <ul>
-                <li className='text-lg font-normal text-secondary-600 flex gap-[12px] items-start justify-start  w-[40vw]'>
-                  <img src={checkIcon} alt='grain consult' />
+                <li className='text-base lg:text-lg font-light lg:font-normal text-secondary-600 flex gap-[12px] items-start justify-start lg:w-[40vw]'>
+                  <img
+                    src={checkIcon}
+                    alt='grain consult'
+                    className='w-[28px] h-[28px]'
+                  />
                   {data.listOne}
                 </li>
-                <li className='py-[20px] text-lg font-normal text-secondary-600 flex gap-[12px] items-start justify-start w-[40vw]'>
-                  <img src={checkIcon} alt='grain consult' />
+                <li className='py-[20px] text-base lg:text-lg font-light lg:font-normal text-secondary-600 flex gap-[12px] items-start justify-start lg:w-[40vw]'>
+                  <img
+                    src={checkIcon}
+                    alt='grain consult'
+                    className='w-[28px] h-[28px]'
+                  />
                   {data.listTwo}
                 </li>
-                <li className='text-lg font-normal text-secondary-600 mb-[32px] flex gap-[12px] items-start justify-start w-[40vw]'>
-                  <img src={checkIcon} alt='grain consult' />
+                <li className='text-base lg:text-lg font-light lg:font-normal text-secondary-600 mb-[32px] flex gap-[12px] items-start justify-start lg:w-[40vw]'>
+                  <img
+                    src={checkIcon}
+                    alt='grain consult'
+                    className='w-[28px] h-[28px]'
+                  />
                   {data.listThree}
                 </li>
               </ul>

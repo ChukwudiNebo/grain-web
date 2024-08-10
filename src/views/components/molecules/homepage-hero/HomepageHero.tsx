@@ -7,7 +7,7 @@ const HomepageHero = () => {
       <h1 className='md:mb-[24px] text-white text-[40px] md:text-[65px] leading-[48px] md:leading-[77px] font-bold mx-auto text-center w-[90%] lg:w-[60%]'>
         Empowering Your Success with Consulting Excellence
       </h1>
-      <p className='text-white font-medium text-base md:text-lg pt-[24px] pb-[47px] leading-[35px] text-center w-[92%] lg:w-[60%] mx-auto'>
+      <p className='text-white font-light lg:font-medium text-base md:text-lg pt-[24px] pb-[47px] leading-[35px] text-center w-[92%] lg:w-[60%] mx-auto'>
         Discover how the ever-evolving global economy shapes customer
         aspirations and influences our business approach. Dive into our
         enthusiasm for conducting meticulous field research and translating it

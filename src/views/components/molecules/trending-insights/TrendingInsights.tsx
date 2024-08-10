@@ -46,16 +46,16 @@ const TrendingInsights = () => {
                 alt='grain consulting'
                 className='w-[340px] md:w-[384px] md:h-[240px]'
               />
-              <h6 className='text-primary-800 text-sm md:text-lg font-light mt-[20px] max-md:w-[300px]'>
+              <h6 className='text-primary-800 text-sm md:text-lg font-light mt-[20px] max-md:w-[300px] text-light'>
                 {data.title}
               </h6>
               <h3 className='text-primary-700 py-[10px] text-xl max-md:leading-[32px] md:text-2xl md:w-[90%] font-medium '>
                 {data.heading}
               </h3>
-              <p className='text-secondary-200 w-[99%] md:w-[98%] mb-[24px] text-sm max-md:leading-[24px] md:text-base'>
+              <p className='text-secondary-200 w-[99%] md:w-[98%] mb-[24px] text-sm max-md:leading-[24px] md:text-base font-light'>
                 {data.paragraph}
               </p>
-              <p className='text-secondary-100 text-sm'>{data.date}</p>
+              <p className='text-secondary-100 text-sm font-light'>{data.date}</p>
             </div>
           ))}
         </div>

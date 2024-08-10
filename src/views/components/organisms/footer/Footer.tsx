@@ -92,7 +92,7 @@ const Footer = () => {
               <h3 className='text-base font-medium text-primary-300'>
                 Follow us
               </h3>
-              <div className='flex flex-col items-start justify-start gap-[12px] md:gap-[12px] mt-[16px]'>
+              <div className='flex flex-col items-start justify-start gap-[12px] md:gap-[12px] mt-[16px] font-light'>
                 {mySocialsData.map((data, index) => (
                   <div
                     key={index}
@@ -109,7 +109,7 @@ const Footer = () => {
               <p className='text-base font-medium'>
                 Subscribe to our publications and events
               </p>
-              <p className='md:my-[20px] text-sm max-w-[293px]'>
+              <p className='md:my-[20px] text-sm max-w-[293px] font-light'>
                 Enter your email below to subscribe to the RF Media Insights
                 newsletter.
               </p>
@@ -131,11 +131,11 @@ const Footer = () => {
         />
       </div>
       <div className='bg-[#364423] py-[43px] md:py-[15px] max-md:mb-[20px] md:mb-[20px]'>
-        <div className='container flex flex-wrap justify-start md:items-center md:justify-between md:text-center text-left max-md:gap-[24px] font-medium text-white'>
-          <div className='font-normal text-sm md:text-xs'>
+        <div className='container flex flex-wrap justify-start md:items-center md:justify-between md:text-center text-left max-md:gap-[24px] font-light text-white'>
+          <div className='font-light text-sm md:text-xs'>
             ©{new Date().getFullYear()} GRAIN. All rights reserved.
           </div>
-          <div className='flex gap-[16px] items-center max-md:justify-center md:text-xs font-normal text-sm'>
+          <div className='flex gap-[16px] items-center max-md:justify-center md:text-xs font-light text-sm'>
             <Link to={'/terms-and-conditions'}>
               <div>Terms and conditions</div>
             </Link>

@@ -42,7 +42,7 @@ const CommunicationPotential = () => {
         Unlocking Your Communication{' '}
         <span className='text-[#bc9e13]'>Potential</span>
       </h1>
-      <div className='container grid grid-cols-1 md:grid-cols-3 gap-y-[64px] gap-x-[32px]'>
+      <div className='container grid grid-cols-1 md:grid-cols-3 gap-y-[34px] md:gap-y-[64px] gap-x-[32px]'>
         {communicationPotentialData.map((data, index) => (
           <div
             key={index}
@@ -51,10 +51,10 @@ const CommunicationPotential = () => {
             <h6 className='text-center bg-secondary-300 rounded-full w-[48px] mx-auto p-2 text-2xl font-medium'>
               {data.id}
             </h6>
-            <h3 className='text-center text-xl mt-[20px] mb-[8px] font-bold text-secondary-900'>
+            <h3 className='text-center text-xl mt-[20px] mb-[8px] font-medium lg:font-bold text-secondary-900'>
               {data.title}
             </h3>
-            <p className='text-center text-secondary-800 w-[73%] mx-auto'>
+            <p className='text-center text-secondary-800 w-[73%] mx-auto font-light'>
               {data.paragraph}
             </p>
           </div>

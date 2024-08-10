@@ -44,12 +44,12 @@ const StartToday = () => {
         Start Today and Register for PMAG{' '}
         <span className='text-[#bc9e13]'>Workshops</span>
       </h1>
-      <div className='container grid grid-cols-1 md:grid-cols-3 gap-y-[130px]'>
+      <div className='container grid grid-cols-1 md:grid-cols-3 gap-y-[75px] md:gap-y-[130px]'>
         {startTodayData.map((data, index) => (
           <div key={index}>
             <h6 className='text-center bg-secondary-300 rounded-full w-[48px] mx-auto p-2 text-2xl font-medium'>{data.id}</h6>
-            <h3 className='text-center text-xl md:text-2xl my-[12px] text-white'>{data.title}</h3>
-            <p className='text-center text-primary-300 w-[90%] md:w-[75%] mx-auto text-base'>{data.paragraph}</p>
+            <h3 className='text-center text-xl md:text-2xl my-[12px] text-white font-medium'>{data.title}</h3>
+            <p className='text-center text-primary-300 w-[90%] md:w-[75%] mx-auto text-base font-light'>{data.paragraph}</p>
           </div>
         ))}
       </div>

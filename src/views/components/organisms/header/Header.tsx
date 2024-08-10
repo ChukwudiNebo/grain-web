@@ -29,7 +29,7 @@ const Header = () => {
   return (
     <>
       {' '}
-      <header className='w-full font-body'>
+      <header className='w-full font-light'>
         <div className='container flex items-center py-4 justify-between w-full'>
           <Link to={'/'} className='w-max'>
             <span className='hidden md:block'>
@@ -47,7 +47,7 @@ const Header = () => {
             <nav className='flex items-center lg:gap-[50px] md:gap-6 gap-4 max-md:hidden text-sm'>
               <Link
                 to={'/about-us'}
-                className='max-lg:hidden hover:text-[#0b7723]'
+                className='max-lg:hidden hover:text-[#0b7723] font-light'
               >
                 About Us
               </Link>
@@ -55,7 +55,7 @@ const Header = () => {
                 <Link
                   to={route.to}
                   key={route.to}
-                  className='hover:text-[#0b7723]'
+                  className='hover:text-[#0b7723] font-light '
                   // className={`${route.title === "Inititaives" && "flex items-center gap-[8px]"}`}
                 >
                   {route.title}
@@ -105,7 +105,7 @@ const Header = () => {
                 </button>
                 <Link to={'/about-us'}>About Us</Link>
                 {routes.map((route) => (
-                  <Link to={route.to} key={route.to} className='text-white'>
+                  <Link to={route.to} key={route.to} className='text-white font-light'>
                     {route.title}
                   </Link>
                 ))}

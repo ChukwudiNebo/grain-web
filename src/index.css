@@ -11,7 +11,8 @@ body {
   box-sizing: border-box;
   font-family: 'Inter', sans-serif;
   /* font-optical-sizing: auto; */
-  font-style: normal;
+  font-style: light;
+  font-weight: 300;
   scroll-behavior: smooth;
   /* font-variation-settings:"slnt" 0; */
 }

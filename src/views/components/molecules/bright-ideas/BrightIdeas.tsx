@@ -10,7 +10,7 @@ const BrightIdeas = () => {
         <h2 className='text-primary-600 text-3xl  xl:text-[50px] md:leading-[60px] max-w-[500px] font-extrabold max-md:mt-[93px]'>
           Fresh insights & bright ideas
         </h2>
-        <p className='text-secondary-400 py-[35px] text-base md:text-lg md:max-w-[85%]'>
+        <p className='text-secondary-400 py-[35px] text-base md:text-lg md:max-w-[85%] font-light'>
           Stay ahead of the curve with our latest PR insights, industry trends,
           and relevant topics.
         </p>
@@ -23,7 +23,7 @@ const BrightIdeas = () => {
       <img
         src={brightIdea}
         alt='grain consultant'
-        className='w-[360px] xl:w-[798px] xl:h-[549px] object-contain'
+        className='xl:w-[798px] xl:h-[549px] object-contain'
       />
     </div>
   );
